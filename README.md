@@ -15,3 +15,5 @@ https://www.mediafire.com/folder/yj83we9uxfcdb/Portableapp
 https://www.mediafire.com/file/wu6fei1bet7mb6z/RetroBar.Portable.32-bit.zip/file
 
 https://www.mediafire.com/folder/ztg79tdbp3o2e/Apa+aja+lah
+
+https://www.mediafire.com/file/6two89usvgt2oth/RE4Remake+DLSS5.rar/file
